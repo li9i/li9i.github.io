@@ -157,6 +157,9 @@ footer {
   display: grid; gap: 1.2rem; margin: 0 0 1.3rem;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }
+@media (min-width: 851px) {
+  .demo-grid > .demo:last-child:nth-child(3n + 1) { grid-column: 2; }
+}
 .demo {
   color: var(--text); text-decoration: none;
   border: 1px solid var(--card-edge); border-radius: 12px;
